@@ -1,16 +1,22 @@
-## Hi there 👋
+# Ben Goodrum
 
-<!--
-**bengoodrum/bengoodrum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Management graduate transitioning into technical operations, automation, and AI-focused roles.
 
-Here are some ideas to get you started:
+## Current Projects
+- HOLDR — BLE tracking product for vapes/small items
+- Python job automation system
+- AI-assisted workflow tools
+- DJ/music production projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech & Tools
+Python • Git • APIs • Automation • SQL • Data Operations • FL Studio
+
+## Currently Learning
+- Workflow automation
+- Technical operations
+- Product development
+- BLE hardware/software integration
+
+## Links
+- LinkedIn: ADD_LINK
+- Portfolio: ADD_LINK
