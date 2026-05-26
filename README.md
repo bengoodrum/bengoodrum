@@ -16,7 +16,3 @@ Python • Git • APIs • Automation • SQL • Data Operations • FL Studio
 - Technical operations
 - Product development
 - BLE hardware/software integration
-
-## Links
-- LinkedIn: ADD_LINK
-- Portfolio: ADD_LINK
